@@ -198,3 +198,90 @@ const arr3 =  [5,6]
 const result=arr1.concat(arr2,arr3);
 console.log(result)
 //Q-4
+const arr2 = [3, 4]
+const arr3 =  [5,6]
+console.log(arr2.concat(arr3));
+//Q-5
+const arr1 = [1, 2]
+const arr2 = [3, 4]
+const arr3 = [5, 6]
+const arr4 = [7, 8]
+const result=arr1.concat(arr2,arr3,arr4);
+console.log(result);
+//12. slice()
+//Q-1
+const arr=[5, 10, 15, 20, 25, 30]
+console.log(arr.slice(2,5))
+//Q-2
+const arr=[10, 20, 30, 40, 50]
+console.log(arr.slice(1,4));
+//Q-3
+const nums=[1,2,3,4,5,6]
+console.log(nums.slice(0,3))
+//Q-4
+const arr=[10, 20, 30, 40, 50]
+console.log(arr.slice(1,4));//no slice is not modify the arry
+//Q-5
+const arr=[10, 20, 30, 40, 50]
+console.log(arr.slice(1,4));
+//13. splice()
+//Q-1
+const name=["Jenil", "Mahir", "Arjun"]
+name.splice(1,0,"krishna")
+console.log(name);
+//Q-2
+const num=[10, 20, 30, 40, 50]
+num.splice(1,2,90);
+console.log(num);
+//Q-3
+const array=[100, 200, 300]
+array.splice(1,1,250);
+console.log(array);
+//Q-4
+const num=[10, 20, 30, 40, 50]
+num.splice(1,2,90);
+num.slice(1,2);
+console.log(num);
+///splice change the original array and slice not change the orignal array
+//Q-5
+const num=[10, 20, 30, 40, 50]
+num.splice(1,2,90);
+console.log(num);//yes change the original array
+///14. toString()
+//Q-1
+const movies=["bedai","vivha","3 idiats","ramayana"]
+console.log(movies.toString());
+//Q-2
+const num=[1,2,3,4];
+console.log(num.toString());
+//Q-3
+const sub=["match","science","computer"];
+console.log(sub.toString());
+//Q-4
+const sub=["match","science","computer"];
+console.log(sub.toString());
+console.log(sub.join("-"));
+//Q-5
+const sub=["match","science","computer"];
+console.log(sub.toString());
+//15. fill()
+//Q-1
+const arr=[1,2,3,4,5,6]
+arr.fill(10);
+console.log(arr);
+//Q-2
+const arr=[1, 2, 3, 4, 5]
+result=arr.fill(0);
+console.log(result);
+//Q-3
+const arr=[1,2,3,4,5]
+result=arr.fill("Hello");
+console.log(result);
+//Q-4
+const arr=[1,2,3,4,5]
+result=arr.fill("Hello");
+console.log(result);//yes change the original array
+//Q-5
+const arr=[1,2,3,4,5]
+result=arr.fill("Hello");
+console.log(result);
