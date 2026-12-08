@@ -59,4 +59,46 @@ let book={
     price:10.99,
     availability:true
 }
-////Q-3
+//Q-3
+const person = {
+    name: "John",
+    age: 30,
+    city: "New York"
+};
+console.log(person.name);
+//Q-4
+const person = {
+    name: "John",
+    age: 30, 
+    city: "New York"
+};
+//Q-5
+const person = {
+    name: "John",
+    age: 30, 
+    city: "New York"
+};
+//Section 3: Creating Objects
+//Q-1
+const student={
+    name:"vedika",
+    age:19,
+    course:"CSE", 
+};
+console.log(student)
+//Q-2
+const student=new Object();
+student.name = "Vedika";
+student.age = 17;
+student.course = "Computer Science";
+console.log(student)
+//Q-3
+function Car(brand, model) {
+    this.brand = brand;
+    this.model = model;
+}
+let car1 = new Car("Toyota", "Fortuner");
+let car2 = new Car("Tata", "Nexon");
+console.log(car1);
+console.log(car2);
+
