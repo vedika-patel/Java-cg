@@ -95,7 +95,6 @@ let student2 = {
     showDetails() {
         console.log(this.name, this.age, this.marks);
     },
-
     checkResult() {
         if (this.marks >= 40) {
             console.log("Pass");
