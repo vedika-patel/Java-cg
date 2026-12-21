@@ -561,5 +561,4 @@
     address: { city: "Ahmedabad", state: "Gujarat" }
   });
 }
-```
 
